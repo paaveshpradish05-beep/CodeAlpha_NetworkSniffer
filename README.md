@@ -1,7 +1,7 @@
 # CodeAlpha_NetworkSniffer
 Task 1: Basic Network Sniffer in Python using `scapy`.
 
-![demo](screenshots.png)
+
 
 ## Features
 - Captures live packets (TCP, UDP, ICMP, ARP, IPv6, DNS queries)

@@ -2,6 +2,7 @@
 Task 1: Basic Network Sniffer in Python using `scapy`.
 
 ![demo](Screenshots.png)
+![demo](dns.png)
 
 ## Features
 - Captures live packets (TCP, UDP, ICMP, ARP, IPv6, DNS queries)
